@@ -1,18 +1,25 @@
-<p align="center"><img src="assets/banner.png" alt="Lin 语音输入法" width="720"></p>
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="Lin 语音输入法 — 全离线 Windows 语音输入法" width="880">
+</p>
 
-# Lin 语音输入法
+<p align="center">
+  <strong>全离线的 Windows 语音输入法：按住说话出中文，按住另一个键说中文直接出英文，还能拼音打字。</strong>
+</p>
 
-**全离线的 Windows 语音输入法：按住说话出中文，按住另一个键说中文直接出英文，还能拼音打字。**
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-111318.svg" alt="Platform: Windows 10/11 x64">
+  <img src="https://img.shields.io/badge/offline-100%25-5e6ad2.svg" alt="Fully offline">
+  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT">
+</p>
 
 不用联网、不用账号、不用把声音传到云端。识别和翻译模型都在你自己电脑上跑，老电脑也能用。
 
-## 为什么做这个
+## 适合谁
 
-Windows 自带语音输入慢，还要联网；云端输入法的翻译要把文字上传服务器。这个输入法把三件事都搬到本地：
-
-- **中文听写**：TinyASR 中文模型只有约 35 MB，流式边说边出字，松手自动修正标点上屏
-- **说中文出英文**：想搜东西但不知道英文怎么说？说中文，上屏的是英文（Mozilla Bergamot 离线翻译，Firefox 同款引擎）
-- **拼音打字**：真 TSF 输入法，Windows 设置里可勾选，Win+空格 切换，组字候选窗
+- 打字慢、想用说话代替键盘的人
+- 经常要把中文想法变成英文搜索/消息的人
+- 不想把语音和文字上传云端的人
+- 老电脑用户（Windows 10 x64 即可，低功耗模式）
 
 ## 功能
 
@@ -24,19 +31,27 @@ Windows 自带语音输入慢，还要联网；云端输入法的翻译要把文
 | 管理界面 | 打开 lin-voice-manager.exe | 模型下载/删除、热键、麦克风、术语词典 |
 | 术语词典 | 管理界面里一行一词 | 专有名词（如群晖、OpenClash）优先识别 |
 
-## 适合谁
+## 为什么做这个
 
-- 打字慢、想用说话代替键盘的人
-- 经常要把中文想法变成英文搜索/消息的人
-- 不想把语音和文字上传云端的人
-- 老电脑用户（Windows 10 x64 即可，低功耗模式）
+Windows 自带语音输入慢，还要联网；云端输入法的翻译要把文字上传服务器。这个输入法把三件事都搬到本地：
+
+- **中文听写**：TinyASR 中文模型只有约 35 MB，流式边说边出字，松手自动修正标点上屏
+- **说中文出英文**：想搜东西但不知道英文怎么说？说中文，上屏的是英文（Mozilla Bergamot 离线翻译，Firefox 同款引擎）
+- **拼音打字**：真 TSF 输入法，Windows 设置里可勾选，Win+空格 切换，组字候选窗
 
 ## 使用
 
-1. 从 [Releases](../../releases) 下载 `Lin语音输入法-setup.exe`（当前 v0.3.2），双击安装
+1. 从 [Releases](https://github.com/hyemw/lin-voice-ime/releases) 下载 `Lin语音输入法-setup.exe`（当前 v0.3.2），双击安装
 2. 安装向导自动注册输入法并加入 Win+空格 切换列表（和微信输入法一样的流程，区别是我们全离线）
-3. 装完打开设置中心，按需下载模型：中文听写（约 35 MB）、中译英（约 55 MB）、拼音词库；已有模型自动复用
+3. 装完打开设置中心，按需下载模型；已有模型自动复用
 4. 按住右 Ctrl 说话试听写；Win+空格 切换到 Lin 语音输入法打拼音；Shift 单击切换中英
+
+| 下载项 | 大小 | 用途 |
+|---|---|---|
+| 安装包 | 约 8 MB | 输入法本体 |
+| 中文听写模型 | 约 35 MB | 中文语音识别 |
+| 中译英模型 | 约 55 MB | 说中文出英文 |
+| 拼音词库 | 约 2 MB | 拼音打字 |
 
 卸载：控制面板 → 程序和功能 → Lin 语音输入法。模型和配置保留在 `%LOCALAPPDATA%\LinVoiceIME`，彻底删除请手动删该文件夹。
 
@@ -52,9 +67,6 @@ Windows 自带语音输入慢，还要联网；云端输入法的翻译要把文
 
 **输入法添加了但切不过去？**
 v0.3.2 起 setup.exe 安装时自动加入键盘列表，重新运行安装包即可。
-
-**模型要下多大？**
-安装包约 8 MB。模型按需：只听写下中文包约 35 MB；要英文再加翻译约 55 MB；拼音词库约 2 MB。
 
 **联网吗？**
 识别和翻译全离线。只有下载模型时联网，之后断网可用。

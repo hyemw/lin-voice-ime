@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Lin 语音输入法 — 全离线 Windows 语音输入法">
+  <rect width="1280" height="360" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1279" height="359" fill="none" stroke="#e6e8eb"/>
+  <g transform="translate(72,84) scale(0.375)">
+    <rect x="16" y="16" width="480" height="480" rx="112" fill="#ffffff" stroke="#e6e8eb" stroke-width="8"/>
+    <line x1="140" y1="216" x2="140" y2="296" stroke="#111318" stroke-width="44" stroke-linecap="round"/>
+    <line x1="212" y1="160" x2="212" y2="352" stroke="#5e6ad2" stroke-width="44" stroke-linecap="round"/>
+    <line x1="284" y1="200" x2="284" y2="312" stroke="#111318" stroke-width="44" stroke-linecap="round"/>
+    <line x1="356" y1="232" x2="356" y2="280" stroke="#c9ccd4" stroke-width="44" stroke-linecap="round"/>
+  </g>
+  <text x="292" y="104" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" letter-spacing="3" fill="#62666d">WINDOWS · FULLY OFFLINE</text>
+  <text x="288" y="180" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="66" font-weight="700" letter-spacing="-1" fill="#111318">Lin 语音输入法</text>
+  <text x="292" y="230" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" fill="#3c4048">按住说话出中文，说中文直接出英文</text>
+  <text x="292" y="270" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="17" fill="#62666d">不用联网 · 不用账号 · 声音不出这台电脑</text>
+
+  <g font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <rect x="820" y="56" width="388" height="248" rx="12" fill="#f6f7f7" stroke="#e6e8eb"/>
+    <text x="852" y="112" font-size="17" fill="#111318"><tspan font-weight="600" fill="#5e6ad2">右 Ctrl</tspan>  按住说话，松手上屏</text>
+    <line x1="852" y1="136" x2="1176" y2="136" stroke="#e6e8eb"/>
+    <text x="852" y="178" font-size="17" fill="#3c4048"><tspan font-weight="600" fill="#5e6ad2">右 Alt</tspan>   说中文，出英文</text>
+    <line x1="852" y1="202" x2="1176" y2="202" stroke="#e6e8eb"/>
+    <text x="852" y="244" font-size="17" fill="#3c4048"><tspan font-weight="600" fill="#5e6ad2">Win+空格</tspan>  拼音打字</text>
+  </g>
+</svg>
